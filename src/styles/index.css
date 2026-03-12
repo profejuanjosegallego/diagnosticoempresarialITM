@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Paleta institucional ITM */
+  --color-itm-blue: #011C5B;
+  --color-itm-blue-light: #0A2D7A;
+  --color-itm-blue-dark: #000E2E;
+  --color-itm-orange: #F19800;
+  --color-itm-orange-light: #F5AD33;
+  --color-itm-orange-dark: #C17A00;
+  --color-itm-gray: #C6C6C6;
+  --color-itm-gray-light: #F5F5F5;
+  --color-itm-gray-dark: #555555;
+  --color-itm-chart-blue: #003863;
+
+  /* Spacing tokens */
+  --spacing-18: 4.5rem;
+
+  /* Radius tokens */
+  --radius-card: 0.75rem;
+  --radius-btn: 0.5rem;
+  --radius-input: 0.5rem;
+
+  /* Shadows */
+  --shadow-card: 0 4px 24px rgba(1, 28, 91, 0.08);
+  --shadow-card-hover: 0 8px 32px rgba(1, 28, 91, 0.14);
+  --shadow-btn: 0 2px 8px rgba(1, 28, 91, 0.15);
+
+  /* Font family */
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+
+  /* Animations */
+  --animate-fade-in: fade-in 0.4s ease-out;
+  --animate-slide-up: slide-up 0.4s ease-out;
+  --animate-scale-in: scale-in 0.3s ease-out;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Global */
+body {
+  font-family: var(--font-sans);
+  color: var(--color-itm-blue);
+  background-color: #FAFBFD;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid var(--color-itm-orange);
+  outline-offset: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-itm-gray-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-itm-gray);
+  border-radius: 3px;
+}
